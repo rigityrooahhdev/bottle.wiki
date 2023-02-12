@@ -12,5 +12,5 @@ Minor Changes:
 
 <br>
 
-[Get Started](https://github.com/rigityrooahhdev/bottle/wiki/docs-0.2)
+[Get Started (Enter the Docs)](https://github.com/rigityrooahhdev/bottle/wiki/docs-0.2)
 
