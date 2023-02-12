@@ -1,6 +1,14 @@
 # Bottle [V.0] 
 ### Dollar store Flask 
 ### Welcome to Bottle, a poorly developed Python framework for developing web applications. 
+
+<br>
+
+### Install
+```python
+pip install bottledollarstoreflask
+```
+
 <br> 
 
 ---- 
