@@ -15,7 +15,7 @@ pip install bottledollarstoreflask
 
 <br>
 
-Note how un complicated it is to make an okish web app wish Bottle. 
+Note how un complicated it is to make an okish web app with Bottle. 
 ```python 
 from bottle import bottle 
 app = Bottle 
