@@ -12,7 +12,7 @@ Note how un complicated it is to make an okish web app wish Bottle.
 from bottle import bottle 
 app = Bottle 
 app.path("/", "surprisingly this will work") 
-app.run("localhost", 80, app.requestHandler) 
+app.run("localhost", 80) 
 ``` 
 
 <br> 
