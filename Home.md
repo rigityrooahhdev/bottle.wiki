@@ -1,4 +1,4 @@
-# Bottle [V.0] 
+# Bottle [V.0.2] 
 ### Dollar store Flask 
 ### Welcome to Bottle, a poorly developed Python framework for developing web applications. 
 
