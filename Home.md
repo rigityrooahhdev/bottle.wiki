@@ -4,11 +4,12 @@
 
 <br>
 
+---- 
 ### Install
 ```python
 pip install bottledollarstoreflask
 ```
-
+[Get Started (Enter the Docs)](https://github.com/rigityrooahhdev/bottle/wiki/docs-0.2)
 <br> 
 
 ---- 
