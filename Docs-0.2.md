@@ -39,7 +39,6 @@ app.run()
 <br>
 
 ###### In Bottle, web pages are displayed in your web app with "paths", which is basically a class object that contains a _path_ (URL path) and some HTML content.
-###### _**Ex:**_
 ```python
 app.path("/", "<h1>aUUUGGHHH</h1>")
 ```
@@ -48,7 +47,6 @@ app.path("/", "<h1>aUUUGGHHH</h1>")
 <br> 
 
 ###### Hol up that theres no way in hell im typing out a whole html document in one string. This is where the `renderPage()` function comes in. We mentioned earlier that all of your HTML pages need to be in a "pages" folder, since this function specifically searches for files in that folder.
-###### _**Ex:**_
 ```python
 app.path("/", app.renderPage("index.html"))
 ```
