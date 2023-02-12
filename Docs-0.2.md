@@ -52,3 +52,5 @@ app.path("/", "<h1>aUUUGGHHH</h1>")
 ```python
 app.path("/", app.renderPage("index.html"))
 ```
+###### Thats pretty much it other than the temporary storage for post requests. To get the stored data use `app.storage`.
+###### Good luck cause this framework is ass.
